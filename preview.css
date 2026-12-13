@@ -42,7 +42,7 @@ a:focus-visible, select:focus-visible, video:focus-visible {
   text-decoration: none;
   font-size: 1.1rem;
 }
-.archive { font-size: .87rem; }
+.studio-links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .87rem; }
 .desk {
   max-width: 1020px;
   margin: 0 auto;
@@ -114,12 +114,13 @@ select {
 }
 .error { color: var(--secondary); }
 @media (max-width: 650px) {
+  .masthead { align-items: flex-start; flex-direction: column; gap: 7px; }
   .desk { display: flex; flex-direction: column; padding-top: 26px; }
   .story { display: contents; }
   .details { order: -4; }
   h1 { order: -3; margin: 0; }
   .episode-select { order: -5; }
-  .thumbnails { order: -2; margin: 0; }
+  .thumbnails { margin: 0; }
   .screen { width: min(100%, 380px); align-self: center; }
   .description, .style, .credits { margin: 0; }
 }

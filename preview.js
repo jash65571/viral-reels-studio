@@ -66,9 +66,17 @@ if (params.has("style") || params.has("cover")) {
     document.querySelector("#error").hidden = true;
     document.querySelector("#file").href = reel.video;
     video.setAttribute("aria-label", reel.title);
+    document.querySelector("#video-length").textContent = "9:16";
     video.poster = reel.poster;
     video.src = reel.video;
   }
+
+  video.addEventListener("loadedmetadata", () => {
+    if (Number.isFinite(video.duration)) {
+      document.querySelector("#video-length").textContent =
+        Math.round(video.duration) + " seconds · 9:16";
+    }
+  });
 
   video.addEventListener("error", () => {
     document.querySelector("#error").hidden = false;
