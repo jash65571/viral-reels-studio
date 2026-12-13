@@ -8,6 +8,11 @@ export const reels = [
     style: "Cut-paper documentary · 19 shots",
     video: "./previews/east-coast-rail-link/reel-c5e59de23c53.mp4",
     poster: "./previews/east-coast-rail-link/cover-c5e59de23c53.png",
+    covers: [
+      {"name": "A ? Departure board", "alt": "Departure-board design comparing seven hours by road with four hours by train", "url": "./previews/east-coast-rail-link/cover-a-c5e59de23c53.png"},
+      {"name": "B ? Tunnel window", "alt": "An archival ECRL train photograph framed in a tall window beside the Genting Tunnel headline", "url": "./previews/east-coast-rail-link/cover-c5e59de23c53.png"},
+      {"name": "C ? Route ticket", "alt": "Rail ticket design sharing the 523-kilometer route and its endpoints", "url": "./previews/east-coast-rail-link/cover-c-c5e59de23c53.png"},
+    ],
     sources: [
       { title: "Associated Press", url: "https://apnews.com/article/2fa63e4a46bb98f06f5de2be19dc7763" },
       { title: "CNA", url: "https://www.channelnewsasia.com/watch/ecrl-launch-6712001" },

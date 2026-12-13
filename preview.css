@@ -73,6 +73,30 @@ h1 {
 }
 .description { max-width: 46ch; font-size: 1.05rem; }
 .style { color: var(--secondary); font-size: .87rem; }
+.thumbnails { width: 100%; margin-top: 26px; }
+.thumbnails h2 { font-size: 1rem; margin: 0 0 9px; }
+.cover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cover-grid a { color: inherit; display: block; text-decoration: none; font-size: .78rem; line-height: 1.35; }
+.cover-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+.cover-grid a:hover span { text-decoration: underline; }
+.cover-grid .selected-cover img { border-color: var(--accent); }
+.cover-grid small { display: block; color: var(--accent); margin-top: 3px; }
 .credits { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--border); }
 .credits h2 { font-size: 1rem; margin: 0 0 9px; }
 .credits ul { padding: 0; display: flex; flex-wrap: wrap; list-style: none; gap: 5px 19px; }
@@ -95,6 +119,7 @@ select {
   .details { order: -4; }
   h1 { order: -3; margin: 0; }
   .episode-select { order: -5; }
+  .thumbnails { order: -2; margin: 0; }
   .screen { width: min(100%, 380px); align-self: center; }
   .description, .style, .credits { margin: 0; }
 }

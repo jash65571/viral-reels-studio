@@ -1,4 +1,4 @@
-import { reels } from "./reels.js?v=c5e59de23c53";
+import { reels } from "./reels.js?v=thumbnails-1";
 
 const params = new URLSearchParams(location.search);
 if (params.has("style") || params.has("cover")) {
@@ -12,7 +12,36 @@ if (params.has("style") || params.has("cover")) {
     timeZone: "UTC",
   });
 
+  function showCovers(reel) {
+    const covers = reel.covers ?? [];
+    const tiles = covers.map(({ name, url, alt }) => {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = url;
+      const image = document.createElement("img");
+      image.src = url;
+      image.alt = alt;
+      image.width = 1080;
+      image.height = 1920;
+      image.decoding = "async";
+      const label = document.createElement("span");
+      label.textContent = name;
+      link.append(image, label);
+      if (url === reel.poster) {
+        link.classList.add("selected-cover");
+        const badge = document.createElement("small");
+        badge.textContent = "Selected";
+        link.append(badge);
+      }
+      item.append(link);
+      return item;
+    });
+    document.querySelector("#cover-grid").replaceChildren(...tiles);
+    document.querySelector("#thumbnails").hidden = !tiles.length;
+  }
+
   function show(reel) {
+    showCovers(reel);
     document.title = reel.title + " · Matter & Motive";
     document.querySelector("#title").textContent = reel.title;
     document.querySelector("#description").textContent = reel.description;
