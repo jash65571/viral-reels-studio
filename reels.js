@@ -5,14 +5,14 @@ export const reels = [
     title: "Malaysia’s New Four-Hour Train Ride",
     date: "2026-12-12",
     description: "Malaysia’s East Coast Rail Link opened its first 523 kilometers on December 12. Follow the express from Gombak to Kota Bharu and see how the Genting Tunnel takes the train through the mountains.",
-    style: "Anidoodle isometric cutaway · 20 animated shots",
-    video: "./previews/east-coast-rail-link/reel-b80ed6d03eb2.mp4",
-    poster: "./previews/east-coast-rail-link/cover.png",
+    style: "Cut-paper documentary · 19 shots",
+    video: "./previews/east-coast-rail-link/reel-c5e59de23c53.mp4",
+    poster: "./previews/east-coast-rail-link/cover-c5e59de23c53.png",
     sources: [
       { title: "Associated Press", url: "https://apnews.com/article/2fa63e4a46bb98f06f5de2be19dc7763" },
       { title: "CNA", url: "https://www.channelnewsasia.com/watch/ecrl-launch-6712001" },
       { title: "Cover photograph", url: "https://commons.wikimedia.org/wiki/File:ECRL_EMU-001_at_China_National_Railway_Test_Centre_(Jul_2026).jpg" },
-      { title: "Anidoodle", url: "https://github.com/alexgreensh/anidoodle" },
+      { title: "Complete media credits", url: "./previews/east-coast-rail-link/credits.html" },
     ],
     photo: {
       credit: "Cover photograph by kaya-yu, cropped from a July 2026 test run of ECRL EMU-001.",

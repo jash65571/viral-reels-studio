@@ -1,4 +1,4 @@
-import { reels } from "./reels.js";
+import { reels } from "./reels.js?v=c5e59de23c53";
 
 const params = new URLSearchParams(location.search);
 if (params.has("style") || params.has("cover")) {
