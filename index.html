@@ -1,15 +1,46 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
-    <link rel="icon" href="./mark.svg" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="./mark.svg">
+    <link rel="stylesheet" href="./preview.css">
     <title>Viral Reels · Matter &amp; Motive</title>
-    <script type="module" crossorigin src="./assets/index-p8hsSI4-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D2rrKwsG.css">
+    <script type="module" src="./preview.js"></script>
   </head>
-  <body style="margin: 0">
-    <div id="root"></div>
+  <body>
+    <header class="masthead">
+      <a class="brand" href="./">
+        <img src="./mark.svg" width="35" height="35" alt="">
+        <span>Matter &amp; Motive</span>
+      </a>
+      <a class="archive" href="./geminids.html">Geminids motion study <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="desk">
+      <section class="screen" aria-label="Reel playback">
+        <video id="video" controls playsinline preload="metadata"></video>
+        <p id="error" class="error" role="status" hidden>
+          The video player could not load the reel. <a id="file" href="./">Open the MP4.</a>
+        </p>
+      </section>
+      <section class="story" aria-labelledby="title">
+        <div class="episode-select" id="episode-select" hidden>
+          <label for="episode">Reel</label>
+          <select id="episode"></select>
+        </div>
+        <div class="details"><time id="date"></time><span>60 seconds · 9:16</span></div>
+        <h1 id="title">Matter &amp; Motive reels</h1>
+        <p class="description" id="description"></p>
+        <p class="style" id="style"></p>
+        <section class="credits" aria-label="Sources and credits">
+          <h2>Sources and credits</h2>
+          <ul id="sources"></ul>
+          <p id="credit"></p>
+        </section>
+        <noscript><p>Enable JavaScript to choose and play a reel.</p></noscript>
+      </section>
+    </main>
   </body>
 </html>

@@ -1,6 +1,6 @@
 # Viral Reels Studio
 
-[Play The Geminids](https://jash65571.github.io/viral-reels-studio/) by Matter & Motive. Compare four ways to animate the same one-minute story. Switch styles while it plays, jump to a scene, try each cover and copy a link to that look.
+[Watch the latest Matter & Motive reel](https://jash65571.github.io/viral-reels-studio/). The [Geminids motion study](https://jash65571.github.io/viral-reels-studio/geminids.html) compares four ways to animate the same one-minute story, with interactive styles, scenes and covers.
 
 This is a public, read-only demonstration. It runs in the browser. No account, API key, analytics, upload control or scheduling service is needed.
 
@@ -16,7 +16,7 @@ cd viral-reels-studio
 python -m http.server 8080 --bind 127.0.0.1
 ~~~
 
-Open http://127.0.0.1:8080/ in a browser. GitHub Pages only serves the static demo. Production tools and unreleased stories are separate.
+Open http://127.0.0.1:8080/ in a browser. GitHub Pages serves the public previews and the motion study. The reel index lives in `reels.js`, with the featured reel first. Production tools and drafts stay in the private studio.
 
 ## Credits
 

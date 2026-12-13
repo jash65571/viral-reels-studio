@@ -1,0 +1,23 @@
+// The first entry is the featured reel. List only reviewed Pages previews.
+export const reels = [
+  {
+    slug: "east-coast-rail-link",
+    title: "Malaysia’s New Four-Hour Train Ride",
+    date: "2026-12-12",
+    description: "Malaysia’s East Coast Rail Link opened its first 523 kilometers on December 12. Follow the express from Gombak to Kota Bharu and see how the Genting Tunnel takes the train through the mountains.",
+    style: "Anidoodle isometric cutaway · 20 animated shots",
+    video: "./previews/east-coast-rail-link/reel-b80ed6d03eb2.mp4",
+    poster: "./previews/east-coast-rail-link/cover.png",
+    sources: [
+      { title: "Associated Press", url: "https://apnews.com/article/2fa63e4a46bb98f06f5de2be19dc7763" },
+      { title: "CNA", url: "https://www.channelnewsasia.com/watch/ecrl-launch-6712001" },
+      { title: "Cover photograph", url: "https://commons.wikimedia.org/wiki/File:ECRL_EMU-001_at_China_National_Railway_Test_Centre_(Jul_2026).jpg" },
+      { title: "Anidoodle", url: "https://github.com/alexgreensh/anidoodle" },
+    ],
+    photo: {
+      credit: "Cover photograph by kaya-yu, cropped from a July 2026 test run of ECRL EMU-001.",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
+  },
+];
