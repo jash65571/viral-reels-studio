@@ -4,11 +4,11 @@
 
 This is a public, read-only demonstration. It runs in the browser. No account, API key, analytics, upload control or scheduling service is needed.
 
-## Malaysia?s New Four-Hour Train Ride
+## Malaysia’s New Four-Hour Train Ride
 
 [Watch the reel and browse the full-size covers](https://jash65571.github.io/viral-reels-studio/?reel=east-coast-rail-link#thumbnails).
 
-| A ? Departure board | B ? Tunnel window **(selected)** | C ? Route ticket |
+| A · Departure board | B · Tunnel window **(selected)** | C · Route ticket |
 | --- | --- | --- |
 | <a href="previews/east-coast-rail-link/cover-a-c5e59de23c53.png"><img width="180" src="previews/east-coast-rail-link/cover-a-c5e59de23c53.png" alt="Departure board showing seven hours by road and four hours by train"></a> | <a href="previews/east-coast-rail-link/cover-c5e59de23c53.png"><img width="180" src="previews/east-coast-rail-link/cover-c5e59de23c53.png" alt="Selected tunnel window cover showing the ECRL train"></a> | <a href="previews/east-coast-rail-link/cover-c-c5e59de23c53.png"><img width="180" src="previews/east-coast-rail-link/cover-c-c5e59de23c53.png" alt="Route ticket showing the 523-kilometer railway"></a> |
 
